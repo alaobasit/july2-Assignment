@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Course Application Page</title>
+</head>
+<body>
+    <h1>Course Application Page</h1>
+    <p>Welcome! Please fill out this application form to join your preferred course track. Make sure to provide accurate information so we can process your application smoothly. If you have any questions, feel free to reach out!</p><hr/>
+    <form action="">
+        <fieldset>
+            <legend>Course Application</legend>
+            <label for="select your course">Select Your Course</label>
+        <select>
+            <option value="front end">Front End</option>
+            <option value="backend">Backend</option>
+            <option value="fullstack">Fullstack</option>
+        </select><br/>
+        <label for="color">Color</label>
+        <input type="color"><br/>
+
+        <label for="date of birth">Date Of Birth</label>
+        <input type="date" min="1990-01-01" max="2007-01-01" required><br/>
+
+        <label for="time">Interview Time</label>
+        <input type="time"><br/>
+
+        <label for="experience level">Experience Level</label>
+        <input type="range" min="0" max="100"><br/>
+
+        <label for="referral code">Referral Code</label>
+        <input type="text" value="FR5589R3W"disabled>
+        <br/>
+        
+        <label for="avalability"></label>
+        <input type="radio" name="avalability" value="Online">
+        <label for="online">Online</label><br/>
+
+        <input type="radio" name="avalability" value="In Person">
+        <label for="in Person">In Person</label><br/>
+        </fieldset><hr/>
+        <fieldset>
+            <legend>After The Program</legend>
+        
+
+          <label>
+            <input type="checkbox" name="preferences" value="I Want A Certificate">
+              I want a certificate
+          </label>
+
+          <label>
+           <input type="checkbox" name="preferences" value="internship">
+            I want internship placement
+          </label>
+
+         <label>
+          <input type="checkbox" name="preferences" value="mentor-contact">
+            I agree to be contacted by a mentor
+         </label>
+        </fieldset>
+
+
+
+
+        
+        
+
+    </form>
+    
+</body>
+</html>

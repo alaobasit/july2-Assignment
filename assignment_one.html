@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <p>“Please fill out the form below to register as a student. All fields marked with an asterisk (*) are mandatory.”</p>
+    <hr/>
+      <form action="thank_you.html" method="GET" autocomplete="off">
+        <fieldset>
+           <legend>Student Information</legend>
+
+        <label for="first name">First Name*</label>
+        <input type="text" placeholder="first name" required minlength="3" maxlength="15"><br/>
+
+        <label for="last name">Last Name*</label>
+        <input type="text" placeholder="last name" required><br/>
+
+        <label for="password">Password*</label>
+        <input type="password" placeholder="Please Enter Your Password" required><br/>
+
+        <label for="email">Email*</label>
+        <input type="text" placeholder="Please Enter Your Email" required maxlength="20"><br/>
+
+        <label for="age">Age*</label>
+        <input type="number" placeholder="Please Enter Your Age"><br/>
+
+        <label for="gender">Gender*</label>
+        <input type="radio" name="gender" value="Male" >
+        <label for="male">Male</label>
+        
+        <input type="radio" name="gender" value="Female">
+        <label for="female">Female</label>
+
+         <input type="radio" name="gender" value="Other">
+        <label for="Other">Other</label><br/>
+
+       <label for="Select Your Course">Seclect Your Course</label>
+       <select name="select Your Course" required>
+        <option value="Please choose an option"></option>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">Javascript</option>
+        <br/>
+
+        <label>
+            <input type="checkbox"required>
+            I agree to all the Terms And Conditions
+        </label><br/>
+
+          <button type="submit">Submit</button>
+         <button type="reset">Reset</button>
+
+       </select>
+    </form>
+</body>
+</html>
